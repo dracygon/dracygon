@@ -1,12 +1,3 @@
-## Hi, my name is Darina :sun_with_face:
-
-✈️ Ukrainian refugee, currently living in Poland <br>
-🖥️ Learning Computer Science and Graphic Design <br>
-🌍 I speak 6 languages and love learning more (currently learning Hindi - for fun!) <br>
-❤️ Volunteering: Polish lessons for Ukrainian refugees, student council projects and graphic design management for an NGO about space education🪐✨ <br>
-✍️ Building LitKrok – a literature platform in progress, designed to help Ukrainian students understand Polish school books faster <br>
-💡 Developed Finduu, a finance education app, for Technovation Girls 2025 (learned a lot, didn’t win, still proud!)<br>
-
 📫 Let's Connect!
 [LinkedIn](https://www.linkedin.com/in/daryna-honcharenko-573343368?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app)
 [Instagram](https://www.instagram.com/dracygon?igsh=YjUwYm53amlxeGFs&utm_source=qr)
