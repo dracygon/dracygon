@@ -6,7 +6,6 @@
 ❤️ Volunteering: Polish lessons for Ukrainian refugees, student council projects and graphic design management for an NGO about space education🪐✨ <br>
 ✍️ Building LitKrok – a literature platform in progress, designed to help Ukrainian students understand Polish school books faster <br>
 💡 Developed Finduu, a finance education app, for Technovation Girls 2025 (learned a lot, didn’t win, still proud!)<br>
-🧶 Running a small crocheting business to keep my creative side alive <br>
 
 📫 Let's Connect!
 [LinkedIn](https://www.linkedin.com/in/daryna-honcharenko-573343368?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app)
